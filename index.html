@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garagem 80s / Clássicos Nacionais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-site">
+        <nav class="nav-container">
+            <div class="logo">GARAGEM <span>80s</span></div>
+            <ul class="menu">
+                <li><a href="#estoque">Estoque</a></li>
+                <li><a href="#destaques">Destaques</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Lendas da Indústria Brasileira</h1>
+            <p>A maior curadoria de ícones dos anos 80 em estado de novo.</p>
+            <a href="#estoque" class="btn-primary">Ver Estoque</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="destaques" class="section-grid">
+            <h2 class="title-section">Destaques da Semana</h2>
+            <div class="grid-layout">
+                <article class="car-card">
+                    <img src="imagem/imagem5.png" alt="Chevrolet Opala">
+                    <div class="car-details">
+                        <h3>Opala Diplomata 1988</h3>
+                        <p>Motor 4.1 / 6 Cilindros</p>
+                        <span class="price">R$ 85.900</span>
+                        </div>
+                </article>
+                <article class="car-card">
+                    <img src="imagem/imagem6.png" alt="Gol GT">
+                    <div class="car-details">
+                        <h3>VW Gol GTI 1989</h3>
+                        <p>O primeiro nacional com injeção.</p>
+                        <span class="price">R$ 120.000</span>
+                    </div>
+                </article>
+                <article class="car-card">
+                    <img src="imagem/imagem2.png" alt="Ford Escort">
+                    <div class="car-details">
+                        <h3>Ford Escort XR3 1986</h3>
+                        <p>Teto solar e bancos esportivos.</p>
+                        <span class="price">R$ 45.000</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="estoque" class="section-grid bg-alt">
+            <h2 class="title-section">Coleção Completa</h2>
+            <div class="grid-layout">
+                <article class="car-card">
+                    <img src="imagem/imagem3.png" alt="Chevrolet Monza">
+                    <div class="car-details">
+                        <h3>Chevrolet Monza SLE</h3>
+                        <span class="price">R$ 38.000</span>
+                    </div>
+                </article>
+                <article class="car-card">
+                    <img src="imagem/imagem4.png" alt="Fiat Uno 1.5R">
+                    <div class="car-details">
+                        <h3>Fiat Uno 1.5R</h3>
+                        <span class="price">R$ 32.500</span>
+                    </div>
+                </article>
+                <article class="car-card">
+                    <img src="imagem/imagem1.png" alt="VW Passat GTS Pointer">
+                    <div class="car-details">
+                        <h3>VW Passat GTS Pointer</h3>
+                        <span class="price">R$ 55.000</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="contact-section">
+            <div class="contact-container">
+                <h2>Encontre sua raridade</h2>
+                <p>Tem interesse em algum modelo ou quer vender o seu clássico?</p>
+                
+                <form action="#" method="POST" class="form-contato">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Qual carro você procura?</label>
+                        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Proposta</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>
